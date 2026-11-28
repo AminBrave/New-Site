@@ -2,6 +2,7 @@
 import Icon from './Icon.astro';
 import Logo from './Logo.astro';
 import { rich } from '../lib/rich';
+import { imageDims } from '../lib/image-dims';
 import type { Locale, Work, WorkShared } from '../data/types';
 
 interface Props {
@@ -56,10 +57,11 @@ const { t, works, fmt, src } = Astro.props;
                 {w.gallery?.length > 0
                   ? w.gallery.map((g, i) => {
                       const alt = w.shots?.[i] ?? `${w.title} — ${t.ui.shot} ${fmt(i + 1)}`;
+                      const { width, height } = imageDims(g);
                       return (
                         <li>
-                          <a href={src(g)} data-pswp-width="1600" data-pswp-height="1000" target="_blank" rel="noopener">
-                            <img src={src(g)} alt={alt} width="1600" height="1000" loading="lazy" decoding="async" />
+                          <a href={src(g)} data-pswp-width={width} data-pswp-height={height} target="_blank" rel="noopener">
+                            <img src={src(g)} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
                           </a>
                         </li>
                       );

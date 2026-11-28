@@ -25,7 +25,7 @@
 }
 
 @supports not (aspect-ratio: 1) {
-  .gallery img, .gallery .ph { height: 110px; }
+  .gallery .ph { height: 110px; }
 }
 
 /* <dialog> without showModal() (Safari < 15.4, Firefox < 98): the page script opens it as a fixed overlay. */
