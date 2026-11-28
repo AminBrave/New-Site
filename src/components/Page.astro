@@ -89,6 +89,7 @@ const year = fmt(new Date().getFullYear()).replace(/[,٬]/g, '');
   import { initDotTips, initRevealAnimations } from '../scripts/visual-effects';
   import { initPerformanceController } from '../scripts/performance-controller';
   import { initPrintController } from '../scripts/print-controller';
+  import { initGalleryController } from '../scripts/gallery-controller';
 
   /** Runs one feature in isolation so a failure in one never breaks the others. */
   function run(name: string, init: () => void): void {
@@ -113,6 +114,9 @@ const year = fmt(new Date().getFullYear()).replace(/[,٬]/g, '');
 
   /* ---------- theme switch ---------- */
   run('theme', initThemeController);
+
+  /* ---------- project image galleries (PhotoSwipe, loaded on first use) ---------- */
+  run('gallery', initGalleryController);
 
   /* ---------- copy email ---------- */
   run('copy', initCopyController);

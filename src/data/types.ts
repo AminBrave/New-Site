@@ -48,6 +48,8 @@ export interface Work {
   solution: string;
   results: Metric[];
   tools: string[];
+  /** Optional captions for the gallery images, in the same order as `workShared[id].gallery`. */
+  shots?: string[];
   testimonial?: Testimonial;
 }
 
@@ -70,6 +72,7 @@ export interface UiStrings {
   solution: string; results: string; tools: string; client: string; year: string;
   duration: string; team: string; gallery: string; shot: string; backTop: string;
   deliver: string; approach: string; toolkit: string; related: string;
+  prev: string; next: string; zoom: string; imgError: string;
 }
 
 export interface Locale {

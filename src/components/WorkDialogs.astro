@@ -52,9 +52,18 @@ const { t, works, fmt, src } = Astro.props;
             {w.results?.length > 0 && <section class="blk"><h3><span class="tile sm"><Icon name="trend" size={18} /></span>{t.ui.results}</h3>
               <ul class="kpis">{w.results.map((r) => <li><b>{r.value}</b><span>{r.label}</span></li>)}</ul></section>}
             <section class="blk"><h3><span class="tile sm"><Icon name="image" size={18} /></span>{t.ui.gallery}</h3>
-              <ul class="gallery">
+              <ul class="gallery" data-gallery data-label-prev={t.ui.prev} data-label-next={t.ui.next} data-label-close={t.ui.close} data-label-zoom={t.ui.zoom} data-label-error={t.ui.imgError}>
                 {w.gallery?.length > 0
-                  ? w.gallery.map((g, i) => <li><img src={src(g)} alt={`${w.title} — ${t.ui.shot} ${fmt(i + 1)}`} loading="lazy" decoding="async" /></li>)
+                  ? w.gallery.map((g, i) => {
+                      const alt = w.shots?.[i] ?? `${w.title} — ${t.ui.shot} ${fmt(i + 1)}`;
+                      return (
+                        <li>
+                          <a href={src(g)} data-pswp-width="1600" data-pswp-height="1000" target="_blank" rel="noopener">
+                            <img src={src(g)} alt={alt} width="1600" height="1000" loading="lazy" decoding="async" />
+                          </a>
+                        </li>
+                      );
+                    })
                   : [1, 2, 3].map(() => <li class="ph" aria-hidden="true"><Icon name="image" size={28} /><span>{t.ui.shot}</span></li>)}
               </ul></section>
             {w.testimonial && <figure class="quote"><Icon name="quote" size={28} /><blockquote>{w.testimonial.quote}</blockquote><figcaption><b>{w.testimonial.author}</b> · {w.testimonial.title}</figcaption></figure>}

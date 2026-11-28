@@ -49,6 +49,7 @@ export const content: Record<Lang, Locale> = {
       solution: 'Solution', results: 'Results', tools: 'Tools', client: 'Client', year: 'Year',
       duration: 'Duration', team: 'Team', gallery: 'Project images', shot: 'Screenshot', backTop: 'Back to top',
       deliver: 'What I deliver', approach: 'Approach', toolkit: 'Toolkit', related: 'Related work',
+      prev: 'Previous image', next: 'Next image', zoom: 'Zoom in or out', imgError: 'This image could not be loaded.',
     },
     skillsHead: 'Three skills, one workflow',
     processHead: 'How I work',
@@ -275,6 +276,7 @@ export const content: Record<Lang, Locale> = {
           { value: '4.6 / 5', label: 'Agent satisfaction' },
         ],
         tools: ['Figma', 'React', 'TypeScript', 'Claude', 'Cursor', 'Amplitude'],
+        shots: ['Suggested reply with sources', 'Edit-before-send state', 'Pilot results dashboard'],
       },
       {
         id: 'saas-analytics',
@@ -302,6 +304,7 @@ export const content: Record<Lang, Locale> = {
           { value: '30+', label: 'Documented chart components' },
         ],
         tools: ['Figma', 'React', 'Next.js', 'TanStack Query', 'Storybook', 'Claude', 'GitHub Copilot'],
+        shots: ['Guided setup checklist', 'Main dashboard', 'Chart component library'],
       },
       {
         id: 'fintech-app',
@@ -329,6 +332,7 @@ export const content: Record<Lang, Locale> = {
           { value: 'AA', label: 'WCAG 2.1 conformance' },
         ],
         tools: ['Figma', 'Vue 3', 'Nuxt', 'Pinia', 'TypeScript', 'Vitest', 'Cypress'],
+        shots: ['Transfer flow on mobile', 'Transaction history', 'Card management'],
       },
       {
         id: 'design-system',
@@ -356,6 +360,7 @@ export const content: Record<Lang, Locale> = {
           { value: '6', label: 'Projects adopted it' },
         ],
         tools: ['Figma', 'React', 'Vue', 'Storybook', 'Sass', 'Style Dictionary'],
+        shots: ['Design tokens synced from Figma', 'Component library in Storybook', 'One system, three brand themes'],
       },
       {
         id: 'learning-portal',
@@ -383,6 +388,7 @@ export const content: Record<Lang, Locale> = {
           { value: '2x', label: 'Mobile sessions' },
         ],
         tools: ['Vue', 'Vue Router', 'Sass', 'JavaScript (ES6)', 'Figma', 'Git'],
+        shots: ['Lesson player and course outline', 'Learning progress dashboard', 'Mobile course screens'],
       },
     ],
     experience: [
@@ -430,6 +436,7 @@ export const content: Record<Lang, Locale> = {
       solution: 'راه‌حل', results: 'نتایج', tools: 'ابزارها', client: 'کارفرما', year: 'سال',
       duration: 'مدت', team: 'تیم', gallery: 'تصاویر پروژه', shot: 'تصویر', backTop: 'بازگشت به بالا',
       deliver: 'آنچه تحویل می‌دهم', approach: 'رویکرد', toolkit: 'جعبه‌ابزار', related: 'نمونه‌کارهای مرتبط',
+      prev: 'تصویر قبلی', next: 'تصویر بعدی', zoom: 'بزرگ‌نمایی', imgError: 'بارگذاری این تصویر ممکن نشد.',
     },
     skillsHead: 'سه مهارت، یک جریان کار',
     processHead: 'روش کار',
@@ -656,6 +663,7 @@ export const content: Record<Lang, Locale> = {
           { value: '۴٫۶ از ۵', label: 'رضایت کارشناسان' },
         ],
         tools: ['Figma', 'React', 'TypeScript', 'Claude', 'Cursor', 'Amplitude'],
+        shots: ['پیشنهاد پاسخ همراه با منابع', 'حالت ویرایش پیش از ارسال', 'داشبورد نتایج دوره آزمایشی'],
       },
       {
         id: 'saas-analytics',
@@ -683,6 +691,7 @@ export const content: Record<Lang, Locale> = {
           { value: '۳۰+', label: 'کامپوننت نمودار مستندشده' },
         ],
         tools: ['Figma', 'React', 'Next.js', 'TanStack Query', 'Storybook', 'Claude', 'GitHub Copilot'],
+        shots: ['چک‌لیست راه‌اندازی هدایت‌شده', 'داشبورد اصلی', 'کتابخانه کامپوننت‌های نمودار'],
       },
       {
         id: 'fintech-app',
@@ -710,6 +719,7 @@ export const content: Record<Lang, Locale> = {
           { value: 'AA', label: 'انطباق با WCAG 2.1' },
         ],
         tools: ['Figma', 'Vue 3', 'Nuxt', 'Pinia', 'TypeScript', 'Vitest', 'Cypress'],
+        shots: ['جریان انتقال وجه در موبایل', 'تاریخچه تراکنش‌ها', 'مدیریت کارت‌ها'],
       },
       {
         id: 'design-system',
@@ -737,6 +747,7 @@ export const content: Record<Lang, Locale> = {
           { value: '۶', label: 'پروژه‌ای که آن را پذیرفتند' },
         ],
         tools: ['Figma', 'React', 'Vue', 'Storybook', 'Sass', 'Style Dictionary'],
+        shots: ['توکن‌های طراحی همگام با Figma', 'کتابخانه کامپوننت در Storybook', 'یک سیستم، سه تم برند'],
       },
       {
         id: 'learning-portal',
@@ -764,6 +775,7 @@ export const content: Record<Lang, Locale> = {
           { value: '۲ برابر', label: 'نشست‌های موبایل' },
         ],
         tools: ['Vue', 'Vue Router', 'Sass', 'JavaScript (ES6)', 'Figma', 'Git'],
+        shots: ['پخش‌کننده درس و فهرست دوره', 'داشبورد پیشرفت یادگیری', 'صفحه‌های موبایل دوره'],
       },
     ],
     experience: [
@@ -776,11 +788,11 @@ export const content: Record<Lang, Locale> = {
 
 // Images and links shared by both languages. Paths are relative to /public (or use full https:// URLs).
 export const workShared: Record<string, WorkShared> = {
-  'ai-copilot': { logo: '', cover: '', color: 'var(--fill-content)', url: '', gallery: [] },
-  'saas-analytics': { logo: '', cover: '', color: 'var(--fill-content)', url: '', gallery: [] },
-  'fintech-app': { logo: '', cover: '', color: 'var(--fill-woo)', url: '', gallery: [] },
-  'design-system': { logo: '', cover: '', color: 'var(--fill-ux)', url: '', gallery: [] },
-  'learning-portal': { logo: '', cover: '', color: 'var(--fill-woo)', url: '', gallery: [] },
+  'ai-copilot': { logo: '', cover: '', color: 'var(--fill-content)', url: '', gallery: ['images/projects/ai-copilot/1.svg', 'images/projects/ai-copilot/2.svg', 'images/projects/ai-copilot/3.svg'] },
+  'saas-analytics': { logo: '', cover: '', color: 'var(--fill-content)', url: '', gallery: ['images/projects/saas-analytics/1.svg', 'images/projects/saas-analytics/2.svg', 'images/projects/saas-analytics/3.svg'] },
+  'fintech-app': { logo: '', cover: '', color: 'var(--fill-woo)', url: '', gallery: ['images/projects/fintech-app/1.svg', 'images/projects/fintech-app/2.svg', 'images/projects/fintech-app/3.svg'] },
+  'design-system': { logo: '', cover: '', color: 'var(--fill-ux)', url: '', gallery: ['images/projects/design-system/1.svg', 'images/projects/design-system/2.svg', 'images/projects/design-system/3.svg'] },
+  'learning-portal': { logo: '', cover: '', color: 'var(--fill-woo)', url: '', gallery: ['images/projects/learning-portal/1.svg', 'images/projects/learning-portal/2.svg', 'images/projects/learning-portal/3.svg'] },
 };
 
 // Validate cross-record relationships when Astro imports this module during a build.
