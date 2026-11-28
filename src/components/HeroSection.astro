@@ -6,7 +6,7 @@ import type { Locale } from '../data/types';
 
 interface Props { t: Locale }
 const { t } = Astro.props;
-const roleIcons: IconName[] = ['ux', 'cart', 'content'];
+const roleIcons: IconName[] = ['ux', 'code', 'content'];
 const roleClasses = ['r-ux', 'r-woo', 'r-content'];
 const arrow = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 ---
@@ -47,7 +47,7 @@ const arrow = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true
             <rect x="44" y="92" width="96" height="7" rx="3.5" class="c-b"/><rect x="148" y="92" width="40" height="7" rx="3.5" class="c-c"/>
             <rect x="28" y="108" width="54" height="7" rx="3.5" class="c-a"/>
             <circle cx="214" cy="132" r="22" class="acc"/>
-            <g transform="translate(202 120)" class="cart-ic"><circle cx="7" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/><path d="M1 3h3l2.2 11h11l1.8-7H5"/></g>
+            <g transform="translate(202 120)" class="cart-ic"><path d="M4 13l5 5L20 7"/></g>
           </g></g>
           <g transform="translate(34 204)"><g class="card" style="--i:2">
             <rect class="surf" x="0" y="0" width="214" height="126" rx="16"/>

@@ -32,7 +32,7 @@ const src = (path: string): string => (/^(https?:)?\/\//.test(path) ? path : `${
 const works = t.work.map((w) => ({ ...w, ...workShared[w.id] }));
 const meta: Record<DisciplineId, { icon: IconName; color: string }> = {
   ux: { icon: 'ux', color: 'var(--fill-ux)' },
-  woo: { icon: 'cart', color: 'var(--fill-woo)' },
+  woo: { icon: 'code', color: 'var(--fill-woo)' },
   content: { icon: 'content', color: 'var(--fill-content)' },
 };
 const discs = t.disciplines.map((d) => ({ ...d, ...meta[d.id] }));

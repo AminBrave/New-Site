@@ -19,7 +19,7 @@ const TABS: Array<[TabId, string]> = [['colors', 'Colors'], ['type', 'Type'], ['
 const COLOR_ROWS: Array<[keyof ModeColors, string, string]> = [
   ['paper', 'Page background', ''], ['surface', 'Cards and dialogs', ''], ['ink', 'Text', ''], ['muted', 'Secondary text', ''],
   ['line', 'Borders', ''], ['accent', 'Brand color', 'Links, buttons, focus ring'], ['onAccent', 'Text on brand color', ''],
-  ['mark', 'Highlighter', ''], ['ux', 'UI/UX color', ''], ['woo', 'WooCommerce color', ''], ['content', 'Content color', ''],
+  ['mark', 'Highlighter', ''], ['ux', 'UI/UX color', ''], ['woo', 'Frontend color', ''], ['content', 'Product design color', ''],
 ];
 const EASINGS: Array<[string, string]> = [
   ['Smooth', 'cubic-bezier(.3, .6, .2, 1)'], ['Standard', 'cubic-bezier(.2, .7, .2, 1)'], ['Snappy', 'cubic-bezier(.4, 0, .2, 1)'],

@@ -48,7 +48,7 @@ export interface Work {
   solution: string;
   results: Metric[];
   tools: string[];
-  testimonial: Testimonial;
+  testimonial?: Testimonial;
 }
 
 /** Images and links shared by both languages. */

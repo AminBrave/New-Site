@@ -29,8 +29,8 @@ export const rules: Rule[] = [
   { fg: 'accent', bg: 'surface', min: 4.5, why: 'links on cards' },
   { fg: 'onAccent', bg: 'accent', min: 4.5, why: 'text on primary buttons' },
   { fg: 'ux', bg: 'paper', min: 3, why: 'UI/UX discipline color' },
-  { fg: 'woo', bg: 'paper', min: 3, why: 'WooCommerce discipline color' },
-  { fg: 'content', bg: 'paper', min: 3, why: 'content discipline color' },
+  { fg: 'woo', bg: 'paper', min: 3, why: 'frontend discipline color' },
+  { fg: 'content', bg: 'paper', min: 3, why: 'product design discipline color' },
   { fg: 'line', bg: 'paper', min: 1.2, why: 'borders stay visible but quiet' },
 ];
 

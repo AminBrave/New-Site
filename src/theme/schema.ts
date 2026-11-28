@@ -17,7 +17,7 @@ export interface ModeColors {
   accent: Hex; // brand color: links, buttons, focus ring
   onAccent: Hex; // text on top of `accent`
   mark: Hex; // highlighter behind hero words
-  ux: Hex; // discipline colors (UI/UX, WooCommerce, content)
+  ux: Hex; // discipline colors (UI/UX, frontend, product design)
   woo: Hex;
   content: Hex;
 }
